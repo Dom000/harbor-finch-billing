@@ -2,13 +2,13 @@
 
 This folder records the technical plan and the discussion that shaped it. The current design uses immutable domain objects, integer inputs, and validation before state changes. The approved module is implemented in [src/](../src/index.ts); verification passed type checking, 110 tests, and compilation.
 
-Recorded on 2026-11-28, using the conversation date in Africa/Lagos.
+Initially recorded on 2026-11-28, using the conversation date in Africa/Lagos. Published to the public [GitHub repository](https://github.com/Dom000/harbor-finch-billing) on 2026-12-01.
 
 | Document | Purpose |
 | --- | --- |
 | [Technical plan](technical-plan.md) | Current requirements, implemented structure, test cases, verification, and choices available for review. |
 | [Decision log](decision-log.md) | Technical disputes, what changed, why, prompt references, and actual code locations. |
-| [AI conversation log](ai-log.md) | Lightly edited user messages and unchanged assistant output through the implementation exchange, including the full original AI plan. |
+| [AI conversation log](ai-log.md) | Lightly edited user messages and unchanged assistant output through the recorded project exchanges, including the full original AI plan. |
 
 ## How to read the records
 
