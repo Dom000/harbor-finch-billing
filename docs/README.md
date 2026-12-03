@@ -7,6 +7,8 @@ Initially recorded on 2026-11-28, using the conversation date in Africa/Lagos. P
 | Document | Purpose |
 | --- | --- |
 | [Technical plan](technical-plan.md) | Current requirements, implemented structure, test cases, verification, and choices available for review. |
+| [Run and test guide](run-test-guide.md) | Setup, nine standalone examples with expected results, input validation checklist, and focused test commands. |
+| [Code explanation guide](code-explanation-guide.md) | Every production class and function, algorithm rationale, OOP choices, complexity, and the discussions that shaped the architecture. |
 | [Decision log](decision-log.md) | Technical disputes, what changed, why, prompt references, and actual code locations. |
 | [AI conversation log](ai-log.md) | Lightly edited user messages and unchanged assistant output through the recorded project exchanges, including the full original AI plan. |
 

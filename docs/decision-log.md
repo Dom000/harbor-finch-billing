@@ -211,6 +211,11 @@ Evidence: [U15](ai-log.md#u15), [A15](ai-log.md#a15), [U16](ai-log.md#u16). The 
 | [U14](ai-log.md#u14) | Authorization to implement the approved plan and keep the conversation log synchronized. |
 | [U15](ai-log.md#u15) | D13–D17, compact source layout, pure-function tests, generated IDs, new README rows, and explicit review of sample-code limitations. |
 | [U16](ai-log.md#u16) | Confirmation that backdating remains allowed despite the contradictory test suggestion. |
+| [U17](ai-log.md#u17) | Public GitHub repository creation and push, recorded in the documentation index. |
+| [U18](ai-log.md#u18) | Getting-started commands and a verified billing example; no change to business rules. |
+| [U19](ai-log.md#u19) | [Run and test guide](run-test-guide.md): every public service operation, nine standalone examples, validation boundaries, expected errors, and 17 focused test commands. |
+| [U20](ai-log.md#u20) | [Code explanation guide](code-explanation-guide.md): every production class and function, OOP approach, algorithms, types, lifecycle, and complexity. |
+| [U21](ai-log.md#u21) | The explanation guide connects algorithm choices to the issues encountered, user corrections, rejected alternatives, and architecture tradeoffs; no new business rule was introduced. |
 
 ## Implementation choices available for review
 

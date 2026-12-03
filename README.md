@@ -13,6 +13,10 @@ npm run check
 
 `check` runs strict type checking, the Vitest suite, and compilation to `dist/`. Use `npm run test:watch` during development. The lockfile pins development dependencies.
 
+For runnable examples covering validation, drafts, voiding, rebilling, flat fees, rounding, dates, and failure atomicity, use the [run and test guide](docs/run-test-guide.md).
+
+For each class, function, algorithm, and the reasons behind the architecture, use the [code explanation guide](docs/code-explanation-guide.md).
+
 ## Example
 
 After `npm run build`, import the compiled ESM module:
