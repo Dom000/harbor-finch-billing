@@ -723,22 +723,3 @@ Created and pushed to [Dom000/harbor-finch-billing](https://github.com/Dom000/ha
 Public repository; `main` is synced. All 110 tests, type checking, and build pass.
 ````
 
-## U24
-
-User
-
-What about the HTML artifact?
-
-## A24
-
-Assistant commentary
-
-````text
-I’ll check the project for an HTML artifact.
-````
-
-Assistant final response
-
-````text
-I haven’t created an HTML artifact yet. Do you mean an interactive billing demo or an HTML version of the explanation guide?
-````
